@@ -122,15 +122,6 @@ k6 run -e VUS=5 -e DURATION=20s load-tests/transfers.js
 
 Java 21, Spring Boot 3, Spring Security, Spring Data JPA, PostgreSQL, Flyway, Kafka, Testcontainers, H2, Micrometer, Prometheus, Grafana, OpenAPI, Docker Compose, GitHub Actions.
 
-## Что обсудить на собеседовании
-
-- почему сумма хранится как `BigDecimal` / `NUMERIC`, а не `double`;
-- как уникальный ключ и hash запроса защищают от двойного списания;
-- зачем счета блокируются в одинаковом порядке и как это снижает риск deadlock;
-- почему ledger пишется вместе с балансами в одной транзакции;
-- какую проблему решает Transactional Outbox;
-- как вынести antifraud и notifications в отдельные сервисы при росте нагрузки.
-
 ## Ограничения demo-версии
 
 - нет реальной интеграции с процессингом, KYC и платёжными системами;
