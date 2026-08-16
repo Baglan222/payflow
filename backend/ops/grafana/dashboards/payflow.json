@@ -1,0 +1,31 @@
+{
+  "annotations": {"list": []},
+  "editable": true,
+  "panels": [
+    {
+      "type": "stat",
+      "title": "Completed transfers",
+      "gridPos": {"h": 8, "w": 8, "x": 0, "y": 0},
+      "targets": [{"expr": "payflow_transfers_total{status=\"completed\"}", "refId": "A"}]
+    },
+    {
+      "type": "stat",
+      "title": "Pending review",
+      "gridPos": {"h": 8, "w": 8, "x": 8, "y": 0},
+      "targets": [{"expr": "payflow_transfers_total{status=\"pending_review\"}", "refId": "A"}]
+    },
+    {
+      "type": "timeseries",
+      "title": "HTTP request rate",
+      "gridPos": {"h": 8, "w": 8, "x": 16, "y": 0},
+      "targets": [{"expr": "sum(rate(http_server_requests_seconds_count[1m])) by (uri)", "refId": "A"}]
+    }
+  ],
+  "schemaVersion": 41,
+  "tags": ["payflow", "spring-boot"],
+  "templating": {"list": []},
+  "time": {"from": "now-30m", "to": "now"},
+  "title": "PayFlow Overview",
+  "uid": "payflow-overview",
+  "version": 1
+}

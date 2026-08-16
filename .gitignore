@@ -1,0 +1,20 @@
+# IDE and operating system
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Java build
+backend/target/
+
+# Frontend build and dependencies
+frontend/node_modules/
+frontend/dist/
+frontend/.vinext/
+frontend/.wrangler/
+frontend/*.tsbuildinfo
